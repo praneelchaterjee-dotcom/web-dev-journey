@@ -24,3 +24,4 @@ Documenting my web development learning path through the **freeCodeCamp** curric
 ## 📂 Repository Structure
 - `recipe page/` — Basic HTML structure and lists practice
 - `02-cat-photo-app/` — *(Coming soon)*
+## Update README with curriculum tracker use this as the commit text
