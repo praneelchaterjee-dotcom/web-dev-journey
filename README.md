@@ -11,7 +11,7 @@ Documenting my web development learning path through the **freeCodeCamp** curric
 
 ### Responsive Web Design
 - [x] Recipe Page
-- [ ] Cat Photo App
+- [x] Cat Photo App
 - [ ] Cafe Menu
 - [ ] **Certification Project:** Survey Form
 - [ ] **Certification Project:** Tribute Page
