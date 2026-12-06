@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+  <body>
+    <header>
+      <h1 id="title">Campus Gym & Training Survey</h1>
+      <p id="description">Help us upgrade equipment, lifting platforms, and training hours for the upcoming semester.</p>
+    </header>
+    <main>
+      <form id="survey-form">
+        <label for="name" id="name-label">Full Name</label>
+        <input id="name" type="text" required placeholder="Enter your full name">
+        <label for="email" id="email-label">Email</label>
+        <input id="email" type="email" required placeholder="Enter your college email address">
+        <label for="number" id="number-label">Weekly Training Sessions</label>
+        <input id="number" type="number" required placeholder="Days per week (1–7)" min="1" max="7">
+        <fieldset>
+        <legend>What is your primary training focus?</legend>
+        <select id="dropdown">
+          <option value="strength">Strength & Powerlifting</option>
+          <option value="calisthenics">Calisthenics & Bodyweight</option>
+          <option value="conditioning">Sports Conditioning & Endurance</option>
+          <option value="hypertrophy">General Hypertrophy & Fitness</option>
+        </select>
+        </fieldset>
+        <fieldset>
+          <legend>Which time slot do you prefer for training?</legend>
+          <input type="radio" name="preferred-slot", value="morning" id="morning">
+          <label for="morning">Morning (6:00 AM – 10:00 AM)</label>
+          <input type="radio" name="preferred-slot", value="afternoon" id="afternoon">
+          <label for="afternoon">Afternoon (1:00 PM – 4:00 PM)</label>
+          <input type="radio" name="preferred-slot", value="evening" id="evening">
+          <label for="evening">Evening (5:00 PM – 8:30 PM)</label>
+        </fieldset>
+        <fieldset>
+          <legend>Which equipment upgrades should we prioritize? (Select all that apply)</legend>
+          <input type="checkbox" value="olympic-barbells" id="barbell">
+          <label for="barbell">Calibrated Olympic Barbells & Bumper Plates</label>
+          <input type="checkbox" value="pullup-rigs" id="rig">
+          <label for="rig">Heavy-Duty Pull-Up & Dip Rigs</label>
+          <input type="checkbox" value="chalk-stations" id="chalk">
+          <label for="chalk">Deadlift Platforms & Chalk Stations</label>
+          <input type="checkbox" value="kettlebells" id="kettlebells">
+          <label for="kettlebells">Competition Kettlebells & Dumbbells</label>
+        </fieldset>
+        <fieldset>
+          <legend>Additional Equipment Requests or Facility Notes</label>
+          <textarea placeholder="Share suggestions on ventilation, rack spacing, or gear..."></textarea>
+          <button type="submit">Submit</button>
+        </fieldset> 
+      </form>
+    </main>
+  </body>
+</html>
