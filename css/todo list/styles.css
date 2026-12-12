@@ -1,0 +1,23 @@
+a{
+  text-decoration: none;
+}
+
+a:link{
+  color: black;
+}
+
+a:hover{
+  color: purple
+}
+
+a:active{
+  color: green;
+}
+
+a:focus{
+  outline: 2px solid black;
+}
+
+a:visited{
+  color: blue;
+}
