@@ -51,3 +51,9 @@ textarea {
   padding: 10px;
 }
 
+input,
+input::placeholder,
+textarea {
+  color: whitesmoke;
+}
+
