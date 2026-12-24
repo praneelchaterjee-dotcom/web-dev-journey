@@ -1,0 +1,52 @@
+body{
+  height: 100vh;
+  background-color: #f0f0f0;
+}
+
+h1{
+  text-align: center;
+}
+
+.feature-card-container{
+  display: block;
+}
+
+label{
+  display: block;
+  width: 300px;
+  border: 1px solid gray;
+  border-radius: 7px;
+  padding: 20px;
+  margin: 10px auto;
+  text-align: center;
+  font-weight: 600;
+  font-size: 20px;
+}
+
+label p{
+  font-weight: normal;
+  font-size: 16px;
+}
+
+input[type="checkbox"]{
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 1px solid gold;
+  border-radius: 4px;
+}
+
+input[type="checkbox"]:checked{
+  background-color: gold;
+  border: 1px solid #B8860B;
+  box-shadow: 0 0 5px gold;
+}
+
+input[type="checkbox"]:checked::after{
+  content: "✓";
+  display: block;
+  text-align: center;
+  font-weight: 700;
+  color: white;
+  line-height: 20px;
+}
