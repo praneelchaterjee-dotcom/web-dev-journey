@@ -16,3 +16,15 @@ body {
 h1 {
   text-align: center;
 }
+
+label {
+  display: block;
+  cursor: pointer;
+  margin: 8px auto;
+}
+
+input[type="checkbox"]{
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
