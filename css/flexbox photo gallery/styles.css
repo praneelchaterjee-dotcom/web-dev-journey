@@ -17,11 +17,12 @@ body {
   border-bottom: 4px solid #fdb347;
 }
 
-
 .gallery {
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
 }
 
 .gallery img {
