@@ -1,0 +1,9 @@
+h1 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.box {
+  max-height: 120px;
+  color: #000;
+}
