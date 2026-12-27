@@ -38,3 +38,19 @@ h1 {
   background: #f4a261;
   order: 0; 
 }
+
+.box3 {
+  background: #ffd166;
+  order: 2;
+  flex-shrink: 3; 
+}
+
+.box4 {
+  background: #4caf50;
+  order: 3;
+}
+
+.box5{
+  background: #457b9d;
+  order: 4;
+}
