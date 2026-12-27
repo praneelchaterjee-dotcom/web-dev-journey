@@ -8,14 +8,14 @@ h1 {
   color: #000;
   border: 1px solid #000;
   display: flex;
-  flex: 0 0 100px;
+  flex: 0 0 150px;
   flex-direction: column;
   align-items: center;
   margin: 10px;
   font-weight: bold;
   font-size: 1.125rem;
   border-radius: 5px;
-  order: 0;
+  order: 0; 
 }
 
 .flex-container {
@@ -26,4 +26,15 @@ h1 {
   padding: 10px;
   margin: 20px auto;
   align-content: space-evenly;
+}
+
+.box1 {
+  background: #f16e79;
+  order: 1; 
+  flex-grow: 1;
+}
+
+.box2 {
+  background: #f4a261;
+  order: 0; 
 }
