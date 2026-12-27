@@ -8,4 +8,6 @@ h1 {
   color: #000;
   border: 1px solid #000;
   display: flex;
+  flex: 1 1 100px;
+  flex-direction: column;
 }
