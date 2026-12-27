@@ -7,8 +7,16 @@ h1{
   text-align: center;
 }
 
+h1:hover{
+  color: #fff;
+}
+
 .feature-card-container{
-  display: block;
+  display: flex;
+  margin: 0 auto;
+  width: 700px;
+  flex-wrap: wrap;
+  justify-content: space-between;
 }
 
 label{
@@ -21,6 +29,13 @@ label{
   text-align: center;
   font-weight: 600;
   font-size: 20px;
+  transition: all 0.2s;
+}
+
+label:hover{
+  transform: scale(1.1);
+  background-color: #fff;
+  box-shadow: 0 0 3px 1px gray;
 }
 
 label p{
@@ -32,14 +47,15 @@ input[type="checkbox"]{
   appearance: none;
   width: 20px;
   height: 20px;
-  border: 1px solid gold;
+  border: 1px solid purple;
   border-radius: 4px;
+  transition: all 0.3s;
 }
 
 input[type="checkbox"]:checked{
-  background-color: gold;
-  border: 1px solid #B8860B;
-  box-shadow: 0 0 5px gold;
+  background-color: purple;
+  border: 1px solid rgb(61, 11, 61);
+  box-shadow: 0 0 5px 1px purple;
 }
 
 input[type="checkbox"]:checked::after{
