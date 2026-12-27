@@ -15,5 +15,14 @@ h1 {
   font-weight: bold;
   font-size: 1.125rem;
   border-radius: 5px;
-  order: 0;
+  order: 0; 
+}
+
+.flex-container {
+  display: flex;
+  flex-wrap: wrap;
+  width: 70%;
+  height: 600px;
+  padding: 10px;
+  margin: 20px auto;
 }
