@@ -1,0 +1,33 @@
+#playing-cards{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card{
+  display: flex;
+  justify-content: space-between;
+}
+
+.left, .middle, .right{
+  width: 100px;
+  height: 200px;
+  border: 1px solid black;
+  border-radius: 10px;
+  font-size: 66px;
+}
+
+.left{
+  align-self: flex-start;
+}
+
+.middle{
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.right{
+  align-self: flex-end;
+}
