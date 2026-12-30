@@ -1,0 +1,11 @@
+#title{
+  margin: 0 auto;
+  font-weight: bold;
+}
+
+#image{
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
